@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Pribadi Muhammad Fakhri Anwar</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(135deg, #a5b4fc, #fbcfe8, #fef9c3);
+      background-size: 300% 300%;
+      animation: gradientMove 10s ease infinite;
+      margin: 0;
+      padding: 0;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container {
+      max-width: 850px;
+      margin: 60px auto;
+      background: rgba(255, 255, 255, 0.25);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+      padding: 40px;
+      color: #1e293b;
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .container:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    }
+
+    h1 {
+      text-align: center;
+      color: #1e3a8a;
+      font-weight: 700;
+      margin-bottom: 15px;
+    }
+
+    h2 {
+      color: #312e81;
+      border-left: 5px solid #6366f1;
+      padding-left: 12px;
+      margin-top: 30px;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 1.8;
+      color: #334155;
+      text-align: justify;
+    }
+
+    img {
+      display: block;
+      margin: 25px auto;
+      width: 260px;
+      border-radius: 50%;
+      border: 5px solid #6366f1;
+      box-shadow: 0 6px 20px rgba(99, 102, 241, 0.4);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    img:hover {
+      transform: scale(1.08);
+      box-shadow: 0 12px 25px rgba(99, 102, 241, 0.6);
+    }
+
+    .highlight {
+      color: #ef4444;
+      font-weight: bold;
+    }
+
+    .accent {
+      color: #16a34a;
+      font-style: italic;
+    }
+
+    .footer {
+      text-align: center;
+      color: #475569;
+      font-size: 14px;
+      margin-top: 40px;
+      border-top: 1px solid rgba(255, 255, 255, 0.5);
+      padding-top: 10px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        margin: 20px;
+        padding: 25px;
+      }
+
+      img {
+        width: 200px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Profil Muhammad Fakhri Anwar</h1>
+
+    <img src="WIN_20231120_11_58_42_Pro.jpg" alt="Foto Profil Muhammad Fakhri Anwar">
+
+    <h2>Tentang Saya</h2>
+    <p>
+      Nama saya <span class="highlight">Muhammad Fakhri Anwar</span>, seorang mahasiswa di <strong>Universitas Gunadarma</strong>.
+      Saya berusia 20 tahun dan tinggal di <strong>Tangerang</strong>.
+    </p>
+
+    <h2>Hobi</h2>
+    <p>
+      Saya suka <span class="accent">bermain game</span>, membaca buku, menonton film, dan bermain basket.
+      Aktivitas ini membantu saya tetap rileks dan seimbang di sela-sela kesibukan kuliah.
+    </p>
+
+    <div class="footer">
+      © 2025 Muhammad Fakhri Anwar — Semua Hak Dilindungi
+    </div>
+  </div>
+</body>
+</html>
